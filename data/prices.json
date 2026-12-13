@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-11-19T11:12:50.757448",
+  "last_updated": "2026-12-12T17:48:06.953231",
   "product": "Monster Energy Zero Ultra 500ml",
   "currency": "EUR",
   "stores": {
     "ab": {
       "name": "AB Vassilopoulos",
-      "price": 1.10,
+      "price": 1.14,
       "available": true,
       "is_discount": false
     },
     "galaxias": {
       "name": "Galaxias",
-      "price": 1.52,
+      "price": 1.14,
       "available": true,
       "is_discount": false
     },
     "halkiadakis": {
       "name": "Halkiadakis",
-      "price": 1.52,
+      "price": 2.00,
       "available": true,
       "is_discount": false
     },
     "kritikos": {
       "name": "Kritikos",
-      "price": 1.49,
+      "price": 1.29,
       "available": true,
       "is_discount": false
     },
     "marketin": {
       "name": "Market In",
-      "price": 1.09,
+      "price": 1.55,
       "available": true,
       "is_discount": false
     },
@@ -53,8 +53,8 @@
     },
     "bazaar": {
       "name": "Bazaar",
-      "price": 1.10,
-      "available": true,
+      "price": null,
+      "available": false,
       "is_discount": false
     },
     "24hr": {
