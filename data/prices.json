@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18T09:13:34.829099",
+  "last_updated": "2026-12-19T08:56:30.932028",
   "product": "Monster Energy Zero Ultra 500ml",
   "currency": "EUR",
   "stores": {
     "ab": {
       "name": "AB Vassilopoulos",
-      "price": 1.12,
-      "available": true,
+      "price": null,
+      "available": false,
       "is_discount": false
     },
     "galaxias": {
