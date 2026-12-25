@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T09:54:40.874628",
+  "last_updated": "2026-12-25T09:57:17.173747",
   "product": "Monster Energy Zero Ultra 500ml",
   "currency": "EUR",
   "stores": {
@@ -47,8 +47,8 @@
     },
     "sklavenitis": {
       "name": "Sklavenitis",
-      "price": 1.12,
-      "available": true,
+      "price": null,
+      "available": false,
       "is_discount": false
     },
     "bazaar": {
