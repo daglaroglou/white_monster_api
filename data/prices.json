@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T09:52:46.000972",
+  "last_updated": "2026-12-28T10:55:56.567548",
   "product": "Monster Energy Zero Ultra 500ml",
   "currency": "EUR",
   "stores": {
@@ -53,8 +53,8 @@
     },
     "bazaar": {
       "name": "Bazaar",
-      "price": null,
-      "available": false,
+      "price": 1.10,
+      "available": true,
       "is_discount": false
     },
     "24hr": {
